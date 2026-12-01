@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 388" role="img" aria-label="Architecture : 3 nœuds Proxmox partagent un stockage Ceph" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13">
+  <rect width="760" height="388" fill="#FFFFFF"/>
+  <text x="24" y="32" font-size="15" font-weight="600" fill="#0E1726">3 nœuds Proxmox, un stockage Ceph partagé : chaque VM peut tourner partout</text>
+  <rect x="24" y="48" width="712" height="316" rx="8" fill="none" stroke="#9AA3B2" stroke-dasharray="4 4"/>
+  <text x="40" y="74" font-weight="600" fill="#5B6577">ESXi 10.30.1.4 (hôte physique)</text>
+  <g stroke="#9AA3B2" stroke-width="1.25">
+    <line x1="148" y1="196" x2="148" y2="212"/>
+    <line x1="380" y1="196" x2="380" y2="212"/>
+    <line x1="612" y1="196" x2="612" y2="212"/>
+  </g>
+  <g>
+    <rect x="40" y="92" width="216" height="104" rx="8" fill="none" stroke="#9AA3B2" stroke-width="1.25"/>
+    <text x="56" y="116" font-weight="600" fill="#0E1726">momo1</text>
+    <text x="56" y="136" font-size="11.5" fill="#5B6577">10.30.1.127</text>
+    <text x="56" y="152" font-size="11.5" fill="#0E1726">CT 101 · VM 200</text>
+    <text x="56" y="168" font-size="11.5" fill="#0E1726">Templates 900, 901, 9000</text>
+    <text x="56" y="184" font-size="11.5" fill="#5B6577">MON · MGR · OSD · MDS</text>
+  </g>
+  <g>
+    <rect x="272" y="92" width="216" height="104" rx="8" fill="none" stroke="#9AA3B2" stroke-width="1.25"/>
+    <text x="288" y="116" font-weight="600" fill="#0E1726">momo2</text>
+    <text x="288" y="136" font-size="11.5" fill="#5B6577">10.30.1.128</text>
+    <text x="288" y="152" font-size="11.5" fill="#0E1726">CT 102</text>
+    <text x="288" y="184" font-size="11.5" fill="#5B6577">MON · MGR · OSD · MDS</text>
+  </g>
+  <g>
+    <rect x="504" y="92" width="216" height="104" rx="8" fill="none" stroke="#9AA3B2" stroke-width="1.25"/>
+    <text x="520" y="116" font-weight="600" fill="#0E1726">momo3</text>
+    <text x="520" y="136" font-size="11.5" fill="#5B6577">10.30.1.129</text>
+    <text x="520" y="152" font-size="11.5" fill="#0E1726">CT 103</text>
+    <text x="520" y="184" font-size="11.5" fill="#5B6577">MON · MGR · OSD · MDS</text>
+  </g>
+  <rect x="40" y="212" width="680" height="40" rx="8" fill="#EEF0F3" stroke="#9AA3B2" stroke-width="1.25"/>
+  <text x="380" y="236" text-anchor="middle" fill="#0E1726">Cluster cluster-tp : Corosync (quorum 2 sur 3) · HA manager · watchdog</text>
+  <rect x="40" y="268" width="680" height="64" rx="8" fill="#FDF1E6" stroke="#D9711C" stroke-width="2"/>
+  <text x="380" y="292" text-anchor="middle" font-weight="600" fill="#0E1726">Ceph Tentacle : 3 OSD de 50 Go, chaque donnée en 3 copies</text>
+  <text x="380" y="314" text-anchor="middle" font-size="11.5" fill="#0E1726">ceph-vm (RBD) : disques des VM et CT · cephfs : sauvegardes, ISO, templates</text>
+  <text x="380" y="352" text-anchor="middle" font-size="11.5" fill="#5B6577">Réseau 10.30.1.0/24 · passerelle et DNS 10.30.1.254 · une carte par nœud (vmbr0)</text>
+</svg>
